@@ -2,8 +2,8 @@ This page provides up-to-date information on what we have covered in class.
 
 ***
 
-Tuesday, January 9
-==================
+Week 1 : Tuesday, January 9
+============================
 
 On the Macs in the Computing Lab, we did the following.  
 
