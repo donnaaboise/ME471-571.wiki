@@ -1,4 +1,5 @@
-Welcome to the ME471-571 wiki!
+Introduction to Parallel Comptuting (ME471)
+==============================================
 
 This is the Wiki for ME 471/571 - 'Introduction to Parallel Computing'.  
 
