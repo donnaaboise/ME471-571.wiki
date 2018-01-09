@@ -51,7 +51,7 @@ We can "run" this file so the commands take effect using the `source` command :
 
     % source .bash_profile
 
-You should see your "Hello, World" greeting, your prompt change color, and your current path displayed in the prompt.  Fee free to customize your prompt - there are dozens of websites showing you how to do this.  Also, you should see that you are getting the correct version of Python : 
+You should see your "Hello, World" greeting, your prompt change color, and your current path displayed in the prompt.  Feel free to customize your prompt - there are dozens of websites showing you how to do this.  Also, you should see that you are getting the correct version of Python : 
 
     % which python
     /usr/local/Anaconda3/bin/python
