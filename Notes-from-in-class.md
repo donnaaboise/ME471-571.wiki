@@ -1,4 +1,4 @@
-This page should provide up to date information on what we have covered in class. 
+This page provides up-to-date information on what we have covered in class. 
 
 ***
 
@@ -71,6 +71,8 @@ First, we will create a directory, and then navigate to that directory and creat
     % jupyter notebook
 
 This should open a browser window with a blank notebook.  From here, you can create your own notebook, or open one that you have downloaded from the course website. 
+
+***
 
 
 
