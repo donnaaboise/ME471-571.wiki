@@ -12,10 +12,12 @@
    * (**demo2**) Passing arguments to a spawned process 
        * `args=` list of arguments to each process
    * (**demo3**) Spawning multiple processes
-       * `join` command to process data in order. 
-   * (**demo4**) Sharing data between processes 
-       * `mp.Value`, `mp.Array`
-   * (**demo5**) Computing a dot product
+       * `join` command to process data in order.
+       * `mp.Value`, `mp.Array`, 'join'
+   * (**demo4**) Computing a dot product
+       * Compute the dot product for N different vectors - do we really have concurrent processes? 
+       * Time effort for multiple processes
+       * Split up data in large array to multiple processes; *gather* sum. 
 
 Some issues that come up : I/O, concurrency, producing output before job is done. 
 
