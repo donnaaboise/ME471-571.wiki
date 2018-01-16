@@ -17,7 +17,7 @@
        * `mp.Value`, `mp.Array`
    * (**demo5**) Computing a dot product
 
-Some issues that come up : I/O, concurrency, 
+Some issues that come up : I/O, concurrency, producing output before job is done. 
 
 ## Thursday
 * Using `%timeit` magic command
