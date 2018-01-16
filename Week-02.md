@@ -12,6 +12,7 @@
    * (**demo2**) Passing arguments to a spawned process 
        * `args=` list of arguments to each process
    * (**demo3**) Spawning multiple processes
+       * Processes could be doing different things
        * `join` command to process data in order.
        * `mp.Value`, `mp.Array`, 'join'
    * (**demo4**) Computing a dot product
