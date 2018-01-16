@@ -18,7 +18,7 @@
    * (**demo4**) Computing a dot product
        * Compute the dot product for N different vectors - do we really have concurrent processes? 
        * Time effort for multiple processes       
-   * (**demo**) Compute the dot product of a single large vector
+   * (**demo5**) Compute the dot product of a single large vector
        * Split up data in large array to multiple processes; *gather* sum. 
 
 Some issues that come up : I/O, concurrency, producing output before job is done. 
