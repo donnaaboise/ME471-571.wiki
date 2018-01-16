@@ -1,19 +1,23 @@
-Week 02 (1/15/2018)
-----
+# Week 02 (1/15/2018)
+
+## Tuesday
 
 * Using the Python `multiprocessing` module
 
-   * Spawning a single process, starting a process, terminating a process  (`class_demo0`)
+   * (**demo0**) Spawning a single process, starting a process, terminating a process, `pid`,`is_alive`,`start`,`terminate`  
+   * (**demo1**) Getting the process to do something 
+       * `target= ` function 
+       * track process in Activity monitor (use `time.sleep()`)
+       * `mp.current_process().name`
+   * (**demo2**) Passing arguments to a spawned process 
+       * `args=` list of arguments to each process
+   * (**demo3**) Spawning multiple processes
+       * `join` command to process data in order. 
+   * (**demo4**) Sharing data between processes 
+       * `mp.Value`, `mp.Array`
+   * (**demo5**) Computing a dot product
 
-``
-    import multiprocessing
-    job = multiprocessing.Process()
-``
+Some issues that come up : I/O, concurrency, 
 
-   * Getting the process to do something ()
-   * Passing arguments to a spawned process
-   * Tracking the process in the Activity Monitor
-   * Spawning multiple processes
-   * Sharing data between processes
-
+## Thursday
 * Using `%timeit` magic command
