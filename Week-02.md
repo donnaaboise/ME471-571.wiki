@@ -23,3 +23,5 @@ Some issues that come up : I/O, concurrency, producing output before job is done
 
 ## Thursday
 * Using `%timeit` magic command
+
+* Pandas to collect and present data
