@@ -14,7 +14,7 @@
    * (**demo3**) Spawning multiple processes
        * Processes could be doing different things
        * `join` command to process data in order.
-       * `mp.Value`, `mp.Array`, 'join'
+       * `mp.Value`, `mp.Array`, `join`
    * (**demo4**) Computing a mean
        * Compute the mean for vector of length N? 
        * Show scaling for multiple processors       
@@ -25,10 +25,13 @@ Some issues that come up : I/O, concurrency, producing output before job is done
 
 ## Thursday
 
-* Using queues to return values from processes
+* Communicating from processes back to main program
+     * Using queues to return values from processes
+     * Using Pipes to communicate between processes
 
-* Using Pipes to communicate between processes
+* Getting timing data
+     * Using `%timeit` magic command
 
-* Using `%timeit` magic command
-
-* Pandas to collect and present data
+* Presenting tables and plots
+     * Using Pandas to create nice tables
+     * Plotting with Matplotlib and Pandas
