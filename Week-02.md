@@ -15,9 +15,9 @@
        * Processes could be doing different things
        * `join` command to process data in order.
        * `mp.Value`, `mp.Array`, 'join'
-   * (**demo4**) Computing a dot product
-       * Compute the dot product for N different vectors - do we really have concurrent processes? 
-       * Time effort for multiple processes       
+   * (**demo4**) Computing a mean
+       * Compute the mean for vector of length N? 
+       * Show scaling for multiple processors       
    * (**demo5**) Compute the dot product of a single large vector
        * Split up data in large array to multiple processes; *gather* sum. 
 
