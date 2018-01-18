@@ -7,6 +7,13 @@ Week 1 : Tuesday, January 9
 
 On the Macs in the Computing Lab, we did the following.  
 
+Python
+------
+
+The first few weeks of this course, we will be using Jupyter Notebooks.   The easiest way to access this notebook technology is to install [Anaconda Pytyon]{}.   This system is available for Mac, Windows and Linux.   For this course, however, it is strongly encouraged that you use  an operating system with a command line interface, such as OSX (on Macs) or Linux.  
+
+The Lab machines have Anaconda Python already installed.  The directions below tell you how to get starting using this version of Python on the lab machines.
+
 Bash commands
 -------------
 
