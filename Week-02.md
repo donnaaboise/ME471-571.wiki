@@ -24,6 +24,11 @@
 Some issues that come up : I/O, concurrency, producing output before job is done. 
 
 ## Thursday
+
+* Using queues to return values from processes
+
+* Using Pipes to communicate between processes
+
 * Using `%timeit` magic command
 
 * Pandas to collect and present data
