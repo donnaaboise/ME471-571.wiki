@@ -1,6 +1,4 @@
-# Week 02 (1/15/2018)
-
-## Tuesday
+## Tuesday (1/16/2018)
 
 * Using the Python `multiprocessing` module
 
@@ -19,7 +17,7 @@
        * Compute the mean for vector of length N? 
        * Show scaling for multiple processors       
 
-## Thursday
+## Thursday (1/18/2018)
 
 * Communicating from processes back to main program
      * Using queues to return values from processes
