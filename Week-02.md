@@ -18,20 +18,10 @@
    * (**demo4**) Computing a mean
        * Compute the mean for vector of length N? 
        * Show scaling for multiple processors       
-   * (**demo5**) Compute the dot product of a single large vector
-       * Split up data in large array to multiple processes; *gather* sum. 
-
-Some issues that come up : I/O, concurrency, producing output before job is done. 
 
 ## Thursday
 
 * Communicating from processes back to main program
      * Using queues to return values from processes
-     * Using Pipes to communicate between processes
 
-* Getting timing data
-     * Using `%timeit` magic command
-
-* Presenting tables and plots
-     * Using Pandas to create nice tables
-     * Plotting with Matplotlib and Pandas
+* Computing the mean of an array of numbers. 
