@@ -19,7 +19,10 @@
 
 ## Thursday
 
-* Communicating from processes back to main program
-     * Using queues to return values from processes
+* (**demo0**) Further discussion of the join command. 
 
-* Computing the mean of an array of numbers. 
+* (**demo1**) Using shared variables with `mp.Value`, `mp.Array` (continued from Tuesday)
+
+* (**demo2**) Using Queues to return value from processes. 
+
+* (**demo3**)  Computing the mean of an array of numbers. 
