@@ -2,13 +2,11 @@ This page provides up-to-date information on what we have covered in class.
 
 ***
 
-Week 1 : Tuesday, January 9
-============================
+# Tuesday, January 9
 
 On the Macs in the Computing Lab, we did the following.  
 
-Python
-------
+## Anaconda Python
 
 The first few weeks of this course, we will be using Jupyter Notebooks.   The easiest way to access this notebook technology is to install [Anaconda Python]{https://www.anaconda.com/download/?lang=en-us#macos}.   This system is available for Mac, Windows and Linux.   For this course, however, it is strongly encouraged that you use  an operating system with a command line interface, such as OSX (on Macs) or Linux.  
 
@@ -67,7 +65,7 @@ If your version says `/usr/bin/python`, then you do not have the correct version
 
 A few other simple commands you should be familiar with are `ls` (list files in a directory), `cp` and `mv` (copy and move files), and `cd` (change a directory).  
 
-Running Jupyter Notebooks
+## Thursday 1/11/2018
 --------------------------
 
 First, we will create a directory, and then navigate to that directory and create a notebook.   Keep in mind that if you are creating these files on the Lab computers, you may lose your work if the machines are re-booted.   To avoid this, you can either store your work in the "THAWSPACE" disk, or save your work to a USB key.
