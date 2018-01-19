@@ -6,6 +6,7 @@
 
 * Use Pipes to communicate between processes.  
 
-See the notes for this week to see samples of how to use Pandas and %%timeit.
+See the (demos)[https://github.com/donnaaboise/ME471-571/tree/master/Week_03/Tues] 
+for this week to see samples of how to use Pandas and %%timeit.  
 
 ## Thursday
