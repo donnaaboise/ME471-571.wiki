@@ -25,6 +25,6 @@ for this week to see samples of how to use Pandas and %%timeit.
 
     $ http://127.0.0.1:8898/
 
-
+Stack Exchange link : [Stack Exchange on communication](https://stackoverflow.com/questions/48351338/overhead-in-python-multiprocessing-module)
 
 ## Thursday
