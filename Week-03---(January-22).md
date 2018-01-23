@@ -9,4 +9,22 @@
 See the [demos](https://github.com/donnaaboise/ME471-571/tree/master/Week_03/Tues) 
 for this week to see samples of how to use Pandas and %%timeit.  
 
+## Virtual Machine : 
+
+* Export `/usr/local/anaconda3` path.   Create `.bash_profile` file
+
+1.  On remote machine 
+
+    $ jupyter notebook --no-browser --port=8898
+
+2.  On local machine
+
+    $ ssh -N -f -L 127.0.0.1:8898:127.0.0.1:8898 donnacalhoun@ME471
+
+3.  IN local browser : 
+
+    $ http://127.0.0.1:8898/
+
+
+
 ## Thursday
