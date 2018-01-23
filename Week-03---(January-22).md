@@ -28,3 +28,9 @@ for this week to see samples of how to use Pandas and %%timeit.
 Stack Exchange link : [Stack Exchange on communication](https://stackoverflow.com/questions/48351338/overhead-in-python-multiprocessing-module)
 
 ## Thursday
+
+Links to papers on finding the Median : 
+
+[Algorithms](http://www.new-npac.org/users/fox/pdftotal/sccs-0743.pdf)
+
+[IEEE Original paper](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=605768)
