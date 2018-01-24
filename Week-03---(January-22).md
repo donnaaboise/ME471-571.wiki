@@ -1,4 +1,4 @@
-## Tuesday
+# Tuesday
 
 * Using %%timeit magic command to time commands in loops.  See this [notebook]().  Onen this file as a "Raw" file, and use your browser "save as" command to save this page as a `.ipynb` file.
 
@@ -13,7 +13,7 @@ for this week to see samples of how to use Pandas and %%timeit.
 
 OIT has set up a  virtual machine for us to use throughout the semester. 
 
-### Logging into the virtual machine 
+### Logging into the virtual machine.  
 
 If you are on  campus, you can log in to the machine through a terminal window using your BSU username and password 
 e.g. 
@@ -22,7 +22,12 @@ e.g.
 
 If you are off-campus, you can log in using a [VPN](https://oit.boisestate.edu/network/vpn-services/). 
 
-* Export `/usr/local/anaconda3` path.   Create `.bash_profile` file
+Once you are logged in, you will want to set up a `.bash_profile` file that contains the following : 
+
+
+### Running 
+
+Export `/usr/local/anaconda3` path.   Create `.bash_profile` file
 
 1. On campus : Use a terminal window to log into the machine using 
 
