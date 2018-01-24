@@ -33,11 +33,11 @@ Export `/usr/local/anaconda3` path.   Create `.bash_profile` file
 
 1.  On remote machine 
 
-    $ jupyter notebook --no-browser --port=8898
+        $ jupyter notebook --no-browser --port=8898
 
 2.  On local machine
 
-    $ ssh -N -f -L 127.0.0.1:8898:127.0.0.1:8898 donnacalhoun@ME471
+        $ ssh -N -f -L 127.0.0.1:8898:127.0.0.1:8898 donnacalhoun@ME471
 
 3.  IN local browser : 
 
