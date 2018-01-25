@@ -45,19 +45,19 @@ In what follows, the *remote machine* refers to the virtual machine supplied by 
 
 Jupyter notebooks can be created, and edited on a local machine,  but stored and run on a remote machine.  To connect your local browser (where a remote notebook will be edited), use the following commands: 
 
-1.  Log into the remote machine and issue the following command at the bash command prompt:
+1.  Log into the **remote machine** and issue the following command at the bash command prompt:
 
         $ jupyter notebook --no-browser --port=8100
 
 where the port number 8100 is replaced by your number.   Please use a port number ending in the number you were assigned in class.  
 
-2.  On the local machine, you will issue the command : 
+2.  On the **local machine**, you will issue the command : 
 
         $ ssh -N -f -L 127.0.0.1:8100:127.0.0.1:8100 donnacalhoun@me471.boisetate.edu
 
 where you will replace 8100 with your port number, and replace `donnacalhoun` with your user name.
 
-3.  In local browser, navigate to the URL
+3.  In **local browser**, navigate to the URL
 
         $ http://127.0.0.1:8100/
 
