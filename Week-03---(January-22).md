@@ -110,8 +110,9 @@ Here are two stack exchange questions I have posted recently :   Both are about 
 [Communication using pipes](https://stackoverflow.com/questions/48437429/passing-arguments-vs-using-pipes-to-communicate-with-child-processes?noredirect=1#comment83867180_48437429)
 ## Thursday
 
-Links to papers on finding the Median : 
+Here is a link to an algorithm on finding the median (the "median of medians" algorithm)
 
-[Algorithms](http://www.new-npac.org/users/fox/pdftotal/sccs-0743.pdf)
+* [Practical Algorithms for Selection on Coarse-Grained Parallel Computers](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=605768)
 
-[IEEE Original paper](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=605768)
+And here is a pre-print of the same paper, but with a more complete description of the algorithm above.
+    [Practical Algorithms for Selection on Coarse Grained Parallel Computers](http://www.new-npac.org/users/fox/pdftotal/sccs-0743.pdf)
