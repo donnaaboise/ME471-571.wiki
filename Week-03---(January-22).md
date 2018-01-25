@@ -18,30 +18,52 @@ OIT has set up a  virtual machine for us to use throughout the semester.
 If you are on  campus, you can log in to the machine through a terminal window using your BSU username and password 
 e.g. 
 
-    $ <username>@ME471    ## e.g. donnacalhoun@ME471
+    $ <username>@me471.boisestate.edu    ## e.g. donnacalhoun@me471.boisestate.edu
 
 If you are off-campus, you can log in using a [VPN](https://oit.boisestate.edu/network/vpn-services/). 
 
-Once you are logged in, you will want to set up a `.bash_profile` file that contains the following : 
+Once you are logged in, you will want to set up (or add to) a `.bash_profile` file that contains the following : 
+
+    # file : .bash_profile
+    # ......   
+    # Add these lines. 
+    export ANACONDA=/usr/local/anaconda3
+    PATH=$ANACONDA/bin:./:$PATH
+    export PATH
+
+After you have edited this file, run it at the command line, and check that you have set up your path correctly : 
+
+    $ source .bash_profile
+    $ which python
+
+If the result is `/usr/local/anaconda3/bin/python`, you are good to go.  Next time you log in, this file will be run automatically, so will always access the correct Python executable.
+
+### Running Jupyter notebooks remote. 
+
+In what follows, the *remote machine* refers to the virtual machine supplied by OIT, although the following instructions will work on any similarly-configured remote machine.  The *local machine* is your desktop or laptop machine.
 
 
-### Running 
+Jupyter notebooks can be created, and edited on a local machine,  but stored and run on a remote machine.  To connect your local browser (where a remote notebook will be edited), use the following commands: 
 
-Export `/usr/local/anaconda3` path.   Create `.bash_profile` file
+1.  Log into the remote machine and issue the following command at the bash command prompt:
 
-1. On campus : Use a terminal window to log into the machine using 
+        $ jupyter notebook --no-browser --port=8100
 
-1.  On remote machine 
+where the port number 8100 is replaced by your number.   Please use a port number ending in the number you were assigned in class.  
 
-        $ jupyter notebook --no-browser --port=8898
+2.  On the local machine, you will issue the command : 
 
-2.  On local machine
+        $ ssh -N -f -L 127.0.0.1:8100:127.0.0.1:8100 donnacalhoun@me471.boisetate.edu
 
-        $ ssh -N -f -L 127.0.0.1:8898:127.0.0.1:8898 donnacalhoun@ME471
+where you will replace 8100 with your port number, and replace `donnacalhoun` with your user name.
 
-3.  IN local browser : 
+3.  In local browser, navigate to the URL
 
-    $ http://127.0.0.1:8898/
+        $ http://127.0.0.1:8100/
+
+again, replacing the port number with your port value.
+
+You can now create, edit, and run  Jupyter notebooks that are stored on the remote machine.  For example, create a new notebook
 
 Stack Exchange link : [Stack Exchange on communication](https://stackoverflow.com/questions/48351338/overhead-in-python-multiprocessing-module)
 
