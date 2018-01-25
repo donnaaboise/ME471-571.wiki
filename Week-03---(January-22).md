@@ -38,7 +38,7 @@ After you have edited this file, run it at the command line, and check that you 
 
 If the result is `/usr/local/anaconda3/bin/python`, you are good to go.  Next time you log in, this file will be run automatically, so will always access the correct Python executable.
 
-### Running Jupyter notebooks remote. 
+### Running Jupyter notebooks remotely
 
 In what follows, the *remote machine* refers to the virtual machine supplied by OIT, although the following instructions will work on any similarly-configured remote machine.  The *local machine* is your desktop or laptop machine.
 
@@ -79,8 +79,35 @@ Then on the local machine
 
 **Note** : Be sure to use the `:` in specifying the copy location. 
 
-Stack Exchange link : [Stack Exchange on communication](https://stackoverflow.com/questions/48351338/overhead-in-python-multiprocessing-module)
+### Generate a public/private ssh key.
 
+If you are tired of typing your password each time you log in, you can generate an ssh public/private key pair.  
+
+On your local machine : 
+
+    (local) $ cd
+    (local) $ mkdir .ssh     # Ignore errors if you already have a directory .ssh
+    (local) $ cd .ssh
+    (local) $ ssh-kegyen -t rsa
+    (local) $ # Hit enter several times until the bash prompt returns
+    (local) $ scp id_rsa.pub yourusername@me471.boisestate.edu:      # don't forget colon at end
+
+Log into your remote machine (this is the last time you should need your password)
+
+    (remote) $ mkdir .ssh    # Ignore errors if you already have this directory
+    (remote) $ mv id_rsa.pub .ssh
+    (remote) $ cd .ssh
+    (remote) $ cat id_rsa.pub >> authorized_keys
+
+Exit the remote machine and log in again.  You should be let in immediately without the password prompt.
+
+### Stack exchange questions. 
+
+Here are two stack exchange questions I have posted recently :   Both are about communication with the child-process.
+
+[Communication overhead](https://stackoverflow.com/questions/48351338/overhead-in-python-multiprocessing-module)
+
+[Communication using pipes](https://stackoverflow.com/questions/48437429/passing-arguments-vs-using-pipes-to-communicate-with-child-processes?noredirect=1#comment83867180_48437429)
 ## Thursday
 
 Links to papers on finding the Median : 
