@@ -47,23 +47,37 @@ Jupyter notebooks can be created, and edited on a local machine,  but stored and
 
 1.  Log into the **remote machine** and issue the following command at the bash command prompt:
 
-        $ jupyter notebook --no-browser --port=8100
+        (remote) $ jupyter notebook --no-browser --port=8100
 
 where the port number 8100 is replaced by your number.   Please use a port number ending in the number you were assigned in class.  
 
 2.  On the **local machine**, you will issue the command : 
 
-        $ ssh -N -f -L 127.0.0.1:8100:127.0.0.1:8100 donnacalhoun@me471.boisetate.edu
+        (local) $ ssh -N -f -L 127.0.0.1:8100:127.0.0.1:8100 donnacalhoun@me471.boisetate.edu
 
 where you will replace 8100 with your port number, and replace `donnacalhoun` with your user name.
 
 3.  In **local browser**, navigate to the URL
 
-        $ http://127.0.0.1:8100/
+        (local) $ http://127.0.0.1:8100/
 
 again, replacing the port number with your port value.
 
-You can now create, edit, and run  Jupyter notebooks that are stored on the remote machine.  For example, create a new notebook
+You can now create, edit, and run  Jupyter notebooks that are stored on the remote machine.  
+
+### Copy local notebooks to remote machine
+
+To copy locally stored notebooks to the remote machine, do the following
+
+    (remote) $ cd
+    (remote) $ mkdir notebooks       # Or use another directory name
+    
+Then on the local machine
+
+    (local) $ # cd to location of local notebooks
+    (local) $ scp my_notebook.ipynb yourusername@me471.boisestate.edu:notebooks
+
+**Note** : Be sure to use the `:` in specifying the copy location. 
 
 Stack Exchange link : [Stack Exchange on communication](https://stackoverflow.com/questions/48351338/overhead-in-python-multiprocessing-module)
 
