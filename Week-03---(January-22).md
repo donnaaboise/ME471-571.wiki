@@ -88,7 +88,7 @@ On your local machine :
     (local) $ cd
     (local) $ mkdir .ssh     # Ignore errors if you already have a directory .ssh
     (local) $ cd .ssh
-    (local) $ ssh-kegyen -t rsa
+    (local) $ ssh-keygen -t rsa
     (local) $ # Hit enter several times until the bash prompt returns
     (local) $ scp id_rsa.pub yourusername@me471.boisestate.edu:      # don't forget colon at end
 
