@@ -15,10 +15,15 @@ OIT has set up a  virtual machine for us to use throughout the semester.
 
 ### Logging into the virtual machine.  
 
-If you are on  campus, you can log in to the machine through a terminal window using your BSU username and password 
-e.g. 
+If you are on  campus, you can log in to the machine through a terminal window using your BSU username and password.
+For example, you can log in as 
 
-    $ <username>@me471.boisestate.edu    ## e.g. donnacalhoun@me471.boisestate.edu
+    $ ssh yourusername@ME471    ## e.g. donnacalhoun@ME471
+
+If you have problems with the domain name, you can also try:
+
+    @ME471.boisestate.edu
+    @me471-lxt-01.boisestate.edu
 
 If you are off-campus, you can log in using a [VPN](https://oit.boisestate.edu/network/vpn-services/). 
 
