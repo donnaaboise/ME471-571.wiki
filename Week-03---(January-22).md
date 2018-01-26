@@ -49,7 +49,6 @@ If the result is `/usr/local/anaconda3/bin/python`, you are good to go.  Next ti
 
 In what follows, the *remote machine* refers to the virtual machine supplied by OIT, although the following instructions will work on any similarly-configured remote machine.  The *local machine* is your desktop or laptop machine.
 
-
 Jupyter notebooks can be created, and edited on a local machine,  but stored and run on a remote machine.  To connect your local browser (where a remote notebook will be edited), use the following commands: 
 
 1.  Log into the **remote machine** and issue the following command at the bash command prompt:
