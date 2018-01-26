@@ -36,6 +36,8 @@ Once you are logged in, you will want to set up (or add to) a `.bash_profile` fi
     PATH=$ANACONDA/bin:./:$PATH
     export PATH
 
+You can create or edit this file using `vi` or `nano`, or you can create it locally, and copy it to your account on the virtual machine using `scp` (see below).  This file should be stored in your home directory.
+
 After you have edited this file, run it at the command line, and check that you have set up your path correctly : 
 
     $ source .bash_profile
