@@ -1,4 +1,4 @@
-Introduction to Parallel Comptuting (ME471)
+Introduction to Parallel Computing (ME471)
 ==============================================
 
 This is the Wiki for ME 471/571 - 'Introduction to Parallel Computing'.  
@@ -6,3 +6,12 @@ This is the Wiki for ME 471/571 - 'Introduction to Parallel Computing'.
 Please use this Wiki to keep up with what we have done in class, and to download any scripts or course code that is needed. 
 
 The course Website is [ME471](http://math.boisestate.edu/~calhoun/teaching/ME471_Spring2018)
+
+Some useful and interesting  links
+=================
+
+* [Python Documentaton](https://docs.python.org/3/)
+
+* [GNU C Library](https://www.gnu.org/software/libc/manual/html_node/index.html#SEC_Contents)
+
+* Jobs for NumPy Developers [BIDS](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
