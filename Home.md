@@ -14,4 +14,8 @@ Some useful and interesting  links
 
 * [GNU C Library](https://www.gnu.org/software/libc/manual/html_node/index.html#SEC_Contents)
 
+* [MPI Tutorial](https://www.math.tu-cottbus.de/~kd/parallel/mpi/mpi-course.book_2.html)
+
+* [LLNL MPI Reference](https://computing.llnl.gov/tutorials/mpi/)
+
 * Jobs for NumPy Developers [BIDS](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
