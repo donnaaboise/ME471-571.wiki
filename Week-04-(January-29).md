@@ -34,7 +34,7 @@ If you'd like to time the results, you can use
 
 # Thursday
 
-## Installing MPI.   
+## Installing MPI   
 
 There are several implementations of the **MPI Standard**.   These include    MPICH, and OpenMPI (not be confused with OpenMP).  Hardware vendors also make available their own versions, e.g. Intel MPI. 
 
@@ -49,3 +49,9 @@ On Ubuntu, a typical installation will look like :
 On OSX, you can use either Home-brew of MacPorts.  You can read about installing using MacPorts [here](https://github.com/ForestClaw/forestclaw/wiki/Install-preliminaries).
  
 Analogous commands can be used to install OpenMPI.  
+
+## Point-to-Point and Collective Communication
+
+* `MPI_Send` and `MPI_Recv`.  Synchronous message passing
+
+* `Scatter`, `Gather` and `Broadcast`.  
