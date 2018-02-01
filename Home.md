@@ -18,6 +18,8 @@ Some useful and interesting  links
 
 * [GNU C Library](https://www.gnu.org/software/libc/manual/html_node/index.html#SEC_Contents)
 
+* [C Tutorial](http://www.lysator.liu.se/c/bwk-tutor.html).  Brian Kernighan's (of Kernighan and Richie fame) Online C tutorial. 
+
 ## MPI 
 
 * [MPI Tutorial](https://www.math.tu-cottbus.de/%7Ekd/parallel/mpi/mpi-course.book_1.html).  A Tutorial provided by the University of Cottbus (Germany). 
