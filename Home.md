@@ -18,7 +18,7 @@ Some useful and interesting  links
 
 * [GNU C Library](https://www.gnu.org/software/libc/manual/html_node/index.html#SEC_Contents)
 
-* [C Tutorial](http://www.lysator.liu.se/c/bwk-tutor.html).  Brian Kernighan's (of Kernighan and Richie fame) Online C tutorial. 
+* [C Tutorial](http://www.lysator.liu.se/c/bwk-tutor.html).  Brian Kernighan's (of Kernighan and Ritchie fame) Online C tutorial. 
 
 ## MPI 
 
