@@ -30,4 +30,4 @@ Some useful and interesting  links
 
 ## Other interesting posts  (jobs and so on). 
 
-* Jobs for NumPy Developers [Berkeley Institute Data Science](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
+* Jobs for NumPy Developers [Berkeley Institute for Data Science](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
