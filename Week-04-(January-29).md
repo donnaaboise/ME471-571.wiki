@@ -50,6 +50,22 @@ On OSX, you can use either Home-brew of MacPorts.  You can read about installing
  
 Analogous commands can be used to install OpenMPI.  
 
+You can check your installation by making sure you have `mpicc` and `mpirun` (or `mpiexec`).   
+
+    $ which mpicc
+    $ which mpirun
+
+You can also check the version you have using 
+
+    $ mpicc --version
+    $ mpirun --version
+
+These two commands are basically scripts (or wrappers) which hides many of the details of compiling and running MPI programs.  For example, 
+
+    $ mpicc -o my_mpi_program mpi_demo.c
+
+will compile the C program `mpi_demo.c` and link to create the executable `my_mpi_program`, which you can run from a command line.   There is usually no need to include paths to libraries and include files.
+
 ## Point-to-Point and Collective Communication
 
 * `MPI_Send` and `MPI_Recv`.  Synchronous message passing
