@@ -10,14 +10,22 @@ The course Website is [ME471](http://math.boisestate.edu/~calhoun/teaching/ME471
 Some useful and interesting  links
 =================
 
+## Python
+
 * [Python Documentaton](https://docs.python.org/3/)
+
+## C programming language
 
 * [GNU C Library](https://www.gnu.org/software/libc/manual/html_node/index.html#SEC_Contents)
 
-* [MPI Tutorial](https://www.math.tu-cottbus.de/~kd/parallel/mpi/mpi-course.book_2.html)
+## MPI 
 
-* [LLNL MPI Reference](https://computing.llnl.gov/tutorials/mpi/)
+* [MPI Tutorial](https://www.math.tu-cottbus.de/%7Ekd/parallel/mpi/mpi-course.book_1.html).  A Tutorial provided by the University of Cottbus (Germany). 
+
+* [LLNL MPI Reference](https://computing.llnl.gov/tutorials/mpi/). Tutorial provided by Lawrence Livermore National Lab. 
 
 * [MPI Forum](http://mpi-forum.org).  This link provides latest information on the MPI Standard.  
 
-* Jobs for NumPy Developers [BIDS](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
+## Other interesting posts  (jobs and so on). 
+
+* Jobs for NumPy Developers [Berkeley Institute Data Science](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
