@@ -34,4 +34,6 @@ If you'd like to time the results, you can use
 
 # Thursday
 
-## Installing MPI.   There are several implementations of the **MPI Standard**.   These include    MVAPICH, and OpenMPI.  Hardware vendors also make available their own versions, e.g. Intel MPI. 
+## Installing MPI.   
+
+There are several implementations of the **MPI Standard**.   These include    MVAPICH, and OpenMPI.  Hardware vendors also make available their own versions, e.g. Intel MPI. 
