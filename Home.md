@@ -18,4 +18,6 @@ Some useful and interesting  links
 
 * [LLNL MPI Reference](https://computing.llnl.gov/tutorials/mpi/)
 
+* [MPI Forum](http://mpi-forum.org).  This link provides latest information on the MPI Standard.  
+
 * Jobs for NumPy Developers [BIDS](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
