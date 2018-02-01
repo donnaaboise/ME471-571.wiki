@@ -36,4 +36,16 @@ If you'd like to time the results, you can use
 
 ## Installing MPI.   
 
-There are several implementations of the **MPI Standard**.   These include    MVAPICH, and OpenMPI.  Hardware vendors also make available their own versions, e.g. Intel MPI. 
+There are several implementations of the **MPI Standard**.   These include    MPICH, and OpenMPI (not be confused with OpenMP).  Hardware vendors also make available their own versions, e.g. Intel MPI. 
+
+Most Linux distributions have package utitilies for installing MPI.  For example, `yum` on RedHat Linux, might look like : 
+
+    $ sudo yum install mpich
+
+On Ubuntu, a typical installation will look like : 
+
+    $ sudo apt-get install mpich
+
+On OSX, you can use either Home-brew of MacPorts.  You can read about installing using MacPorts [here](https://github.com/ForestClaw/forestclaw/wiki/Install-preliminaries).
+ 
+Analogous commands can be used to install OpenMPI.  
