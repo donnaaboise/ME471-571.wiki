@@ -60,11 +60,36 @@ You can also check the version you have using
     $ mpicc --version
     $ mpirun --version
 
-These two commands are basically scripts (or wrappers) which hides many of the details of compiling and running MPI programs.  For example, 
+These two commands are basically scripts (or wrappers) which hides many of the details of compiling and running MPI programs.  Here is a very simple MPI program you can cut and paste into an editor and compile : 
 
-    $ mpicc -o my_mpi_program mpi_demo.c
+    #include <stdio.h>
+    #include <mpi.h>
 
-will compile the C program `mpi_demo.c` and link to create the executable `my_mpi_program`, which you can run from a command line.   There is usually no need to include paths to libraries and include files.
+    void main(int argc, char** argv)    
+    {
+        int my_rank;
+
+        MPI_Init(&argc, &argv);
+
+        /* Some MPI calls here */
+        MPI_Comm_rank(MPI_COMM_WORLD, &my_rank);
+        printf("Hello, World from processor %d\n",my_rank);
+
+        MPI_Finalize();
+
+    }
+
+Compile this file with the line :
+
+    $ mpicc -o mpi_demo0 mpi_demo0.c
+
+This will compile the C program `mpi_demo0.c` and link to create the executable `mpi_demo0`, which you can run from a command line.   There is usually no need to include paths to libraries and include files.
+
+Run it on four processors with the line 
+
+    $ mpirun -n 4 mpi_demo0
+
+
 
 ## Point-to-Point and Collective Communication
 
