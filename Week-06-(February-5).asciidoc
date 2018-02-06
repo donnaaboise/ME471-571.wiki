@@ -1,0 +1,13 @@
+# Tuesday
+
+* (**demo4**) Reduce and AllReduce
+
+* Parallel I/O : Reading from the command line
+
+* More on Send/Recv; using tags
+
+* (**demo5**)  Communicate array from node 0 to node 1
+
+* (**demo6**) Communication array from node 0 to all other processors. 
+
+# Thursday
