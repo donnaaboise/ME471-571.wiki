@@ -8,7 +8,7 @@
 
 * (**demo5**)  Communicate array from node 0 to node 1 using tags
 
-* (**demo6_bug**) Find the bug!!
+* (**demo6_bug**) Find the bug(s)!!
 
 * (**demo6**) Communicate array from node 0 to all other processors (fixed). 
 
