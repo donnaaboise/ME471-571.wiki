@@ -95,4 +95,4 @@ Run it on four processors with the line
 
 * `MPI_Send` and `MPI_Recv`.  Synchronous message passing
 
-* `Scatter`, `Gather` and `Broadcast`.  
+* `MPI_Reduce` 
