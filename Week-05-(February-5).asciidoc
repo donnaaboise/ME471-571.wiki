@@ -8,6 +8,8 @@
 
 * (**demo5**)  Communicate array from node 0 to node 1 using tags
 
-* (**demo6**) Communicate array from node 0 to all other processors.  See also **demo6_bug.c**. 
+* (**demo6_bug**) Find the bug!!
+
+* (**demo6**) Communicate array from node 0 to all other processors (fixed). 
 
 # Thursday
