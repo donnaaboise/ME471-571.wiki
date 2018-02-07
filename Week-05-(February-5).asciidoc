@@ -1,10 +1,10 @@
 # Tuesday
 
-* (**demo4**) MPI_Reduce, MPI_Allreduce and MPI_Bcast (broadcast)
+* (**demo4**) 'MPI_Reduce', 'MPI_Allreduce' and 'MPI_Bcast' (broadcast)
 
 * Parallel I/O : Reading from the command line (see routine 
 
-* More on MPI_Send/MPI_Recv; using tags
+* More on 'MPI_Send'/'MPI_Recv'; using tags
 
 * (**demo5**)  Communicate array from node 0 to node 1 using tags
 
