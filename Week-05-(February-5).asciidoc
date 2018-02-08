@@ -38,10 +38,8 @@ To see that you have everything, try the following
 
 You should see the top level directories
 
-    (bash) ~/ME471-571 (master) % ls
     README.md  Week_02/  Week_04/  Week_06/  Week_08/  Week_10/  Week_12/  Week_14/  lectures/   
     Week_01/   Week_03/  Week_05/  Week_07/  Week_09/  Week_11/  Week_13/  Week_15/  src/
-    (bash) ~/ME471-571 (master) % 
 
 ### A few commonly used Git version control commands
 
@@ -49,16 +47,16 @@ To always make sure you have the latest code, use the `pull` command to "pull" t
 
     $ git pull
 
-One of three things will happen.  
+One of four things will happen.  
 
-1.  You get 
+(1)  You get 
 
     $ git pull
     Already up-to-date.
 
-This means what is says (:-)). 
+This means what it says (:-)). 
 
-2.  You get something like : 
+(2)  You get something like : 
 
     remote: Counting objects: 4, done.
     remote: Compressing objects: 100% (2/2), done.
@@ -72,12 +70,12 @@ This means what is says (:-)).
      1 file changed, 18 insertions(+)
      create mode 100644 Week_05/Thurs/Makefile
 
-This means that there were updates to the file `Makefile` in the repository, but that these changes can be "fast-forwarded".  This happens when you haven't made any changes to your copy of `Makefile`, so your version can be safely updated - you with no risk of losing any work.
+This means that there were updates to the file `Makefile` in the repository, but that these changes can be "fast-forwarded".  This happens when you haven't made any changes to your copy of `Makefile`, so your version can be safely updated and there is  no risk of losing any of your work.
 
-3.  You have made changes to your version of 'Makefile'. If no subsequent changes have been made in the repository version, 
+(3)  You have made changes to your version of 'Makefile'. If no subsequent changes have been made in the repository version, 
 (i.e. your version is the most recent), the nothing will happen when you pull from the repository.
 
-4.  You make changes to your version of `Makefile` AND the owner of the cloud repository also makes changes to the cloud version. In this case, when you pull, the two versions will have to be  merged.  Usually, an editor will  come up with a "merge" message, which you can edit.  The output looks like this: 
+(4)  You make changes to your version of `Makefile` AND the owner of the cloud repository also makes changes to the cloud version. In this case, when you pull, the two versions will have to be  merged.  Usually, an editor will  come up with a "merge" message, which you can edit.  The output looks like this: 
 
     $ git pull
     remote: Counting objects: 5, done.
@@ -88,10 +86,11 @@ This means that there were updates to the file `Makefile` in the repository, but
        a589708..835c45c  master     -> origin/master
     Merge made by the 'recursive' strategy.
 
-Git can be hard to use initially, but is an incredibly powerful way of maintaining code repositories.  The GitHub side (an online code repository is also probably the most widely used site for coding efforts underway all over the world). 
+Git can be hard to use initially, but is an incredibly powerful way of maintaining code repositories.  The GitHub site (an online code repository) is also probably the most widely used site for coding efforts underway all over the world). 
 
 ## Using Make
 
-W
+Codes can be easily compiled using Makefiles.  For example, from your version of the online demonstrations, try the following
 
-This should create a directory `ME471-571` in your `codes` directory, and pull in all of the sample codes.  
+    $ cd Week_05/Thurs
+   
