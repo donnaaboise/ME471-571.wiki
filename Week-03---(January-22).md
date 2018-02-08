@@ -59,7 +59,7 @@ where the port number 8100 is replaced by your number.   Please use a port numbe
 
 2.  On the **local machine**, you will issue the command : 
 
-        (local) $ ssh -N -f -L 127.0.0.1:8100:127.0.0.1:8100 donnacalhoun@me471.boisetate.edu
+        (local) $ ssh -N -f -L 127.0.0.1:8100:127.0.0.1:8100 donnacalhoun@me471.boisestate.edu
 
 where you will replace 8100 with your port number, and replace `donnacalhoun` with your user name.
 
