@@ -13,3 +13,36 @@
 * (**demo6**) Communicate array from node 0 to all other processors (fixed). 
 
 # Thursday
+
+## Using Git version control
+
+If you'd like to have the latest demonstration codes easily available, you can "clone" them from the Git repository.  
+
+First, make sure you have the Git version control system.   To see if you have it, try
+
+    $ which git
+
+If nothing is returned (or `git` is not found), you will need to install it.  You can easily install it through  HomeBrew (OSX), apt-get (Ubuntu Linux), yum (RedHat) or some  other package manager.  Once you have git installed, do the following. 
+
+    $ cd
+    $ mkdir codes    # or any name you'd like
+    $ cd codes
+    $ git clone https://github.com/donnaaboise/ME471-571.git
+
+To see that you have everything, try the following
+
+    $ cd ME471-571
+    $ ls
+
+You should see the top level directories
+
+    (bash) ~/ME471-571 (master) % ls
+    README.md  Week_02/  Week_04/  Week_06/  Week_08/  Week_10/  Week_12/  Week_14/  lectures/   
+    Week_01/   Week_03/  Week_05/  Week_07/  Week_09/  Week_11/  Week_13/  Week_15/  src/
+    (bash) ~/ME471-571 (master) % 
+
+## Using Make
+
+W
+
+This should create a directory `ME471-571` in your `codes` directory, and pull in all of the sample codes.  
