@@ -22,7 +22,9 @@ First, make sure you have the Git version control system.   To see if you have i
 
     $ which git
 
-If nothing is returned (or `git` is not found), you will need to install it.  You can easily install it through  HomeBrew (OSX), apt-get (Ubuntu Linux), yum (RedHat) or some  other package manager.  Once you have git installed, do the following. 
+If nothing is returned (or `git` is not found), you will need to install it.  You can easily install it through  HomeBrew (OSX), apt-get (Ubuntu Linux), yum (RedHat) or some  other package manager.  
+
+Once you have git installed, do the following. 
 
     $ cd
     $ mkdir codes    # or any name you'd like
