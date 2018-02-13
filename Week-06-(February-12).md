@@ -5,6 +5,7 @@
          - Computational statistics.  Easy to parallelize, but communication is a big overhead.
          - Integration. Easy to parallelize. 
          - Linear solves?  Iterative methods (Jacobi, Conjugate Gradient) ? Direct methods (LU Decomposition?) 
+         - Integral equation? Obvious how to parallelize, but expensive nonetheless?
     - Does the code compile?
         - Include directories, libraries
     - Does the code run on 1 processor?  2 processors? and so on?
@@ -25,7 +26,7 @@
      - `Prob2_performance` - Read timing results and plot weak, strong and efficiency plots.  Use `Pandas.Panel` to collect results from different processors.
 
 * Homework details 
-    - Use `Print Preview` to create PDF file.                  
+    - Use `Print Preview` to create PDF file from Jupyter Notebook.
     - Integral equation.
 
 # Thursday
