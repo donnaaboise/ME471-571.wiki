@@ -1,0 +1,22 @@
+# Tuesday
+
+* Workflow 
+    - Does the code compile?
+        - Include directories, libraries
+    - Does the code run on 1 processor?  2 processors? and so on?
+        - Does the hang because sent messages aren't being received, etc. 
+    - Does it produce the correct results on 1 processor, 2 processors, 3, processors, 4, 8, 16 and so on? 
+        - **Verification** : Do you solve the problem accurately? Do a convergence study. 
+        - **Validation** : Does your model give you physically meaningful results in the regimes you are interested in?
+    - What are the performance characteristics? 
+        - **Strong scaling** - Fix the problem size, add more processors.  Timing should scale like T_1/T_p ~ p.
+        - **Weak scaling** - Increase the problem size and the number of processors simultaneously.  T_1/T_p ~ 1
+        - **Speed-up** - Ratio of time on 1 processor to time on p processors.  S_p = T_1/T_p ~ p (for strong scaling)
+        - **Efficiency** - Ratio of speed-up to number of processors.  E_p = S_p/p ~ 1
+        
+* Three notebooks
+     - `Prob2_create_data` - run your code for several values of N and for different processor counts.   Output files store the results
+     - `Prob2_accuracy` - Read output data and plot convergence results for selected processor count
+     - `Prob2_performance` - Read timing results and plot weak, strong and efficiency plots.
+
+
