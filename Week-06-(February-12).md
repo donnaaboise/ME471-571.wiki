@@ -27,7 +27,6 @@
 
 * Homework details 
     - Use `Print Preview` to create PDF file from Jupyter Notebook.
-    - Integral equation.
 
 # Thursday
 
