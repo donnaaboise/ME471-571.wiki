@@ -33,5 +33,8 @@
 
 * An Integral Equation formulation of the solution to a second order differential equation. 
 
+* Accelerated ways of evaluting this integral is the idea is the basis for the Fast Multiple Method (FMM).  See
+(this short course)[https://www.math.nyu.edu/faculty/greengar/shortcourse_fmm.pdf].
+
 * Why would we do this?  Modern hardware may be more favorable to this type of solution.  See SIAM News article
 [How Will the Fast Multipole Method Fare in the Exascale Era?](https://sinews.siam.org/About-the-Author/how-will-the-fast-multipole-method-fare-in-the-exascale-era)
