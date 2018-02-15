@@ -31,4 +31,7 @@
 
 # Thursday
 
-* 
+* An Integral Equation formulation of the solution to a second order differential equation. 
+
+* Why would we do this?  Modern hardware may be more favorable to this type of solution.  See SIAM News article
+[How Will the Fast Multipole Method Fare in the Exascale Era?](https://sinews.siam.org/About-the-Author/how-will-the-fast-multipole-method-fare-in-the-exascale-era)
