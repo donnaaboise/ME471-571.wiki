@@ -29,6 +29,7 @@ More additions to `demo_util` library
 ## Homework \#3 posted
 
 * For this assignment, you will write 5 codes.   In the first two, you will implement the Jacobi method for both cell-centered and node-centered meshes.  In the second two, you will implement the the Gauss-Seidel method on both type of meshes.  In the last code, you will implement the Conjugate Gradient method, on a mesh of your choice.
+My guess is that you will spend about 60% of your time on the first two codes.  After you get those working, you will find that Gauss-Seidel and Conjugate Gradient are relatively straightforward.
 
 # Thursday
 
