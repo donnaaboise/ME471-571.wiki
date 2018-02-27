@@ -32,7 +32,7 @@ More additions to `demo_util` library
 My guess is that you will spend about 60% of your time on the first two codes.  After you get those working, you will find that Gauss-Seidel and Conjugate Gradient are relatively straightforward.
 
 ### Sample code
-A *notebook* showing you the basic algorithm for Jacobi, GS and CG is provided [here](https://github.com/donnaaboise/ME471-571/blob/master/notebooks/iterative_methods.ipynb).
+A **notebook** showing you the basic algorithm for Jacobi, GS and CG is provided [here](https://github.com/donnaaboise/ME471-571/blob/master/notebooks/iterative_methods.ipynb).
 
 # Thursday
 
