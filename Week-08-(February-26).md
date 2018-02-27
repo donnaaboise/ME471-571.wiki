@@ -7,6 +7,7 @@ Discuss implementation details
 * Choice of stopping criteria
 * Computing matrix vector multiply
 * Handling boundary conditions and right hand side
+* Dependence of convergence on right hand side
 
 Added more command line switches
 
