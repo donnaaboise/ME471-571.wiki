@@ -5,7 +5,8 @@ Discuss implementation details
 * More on node-based vs. cell-based meshes
 * Choice of norms
 * Choice of stopping criteria
-* 
+* Computing matrix vector multiply
+* Handling boundary conditions and right hand side
 
 Added more command line switches
 
