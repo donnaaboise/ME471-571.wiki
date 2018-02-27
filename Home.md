@@ -30,8 +30,8 @@ Some useful and interesting  links
 
 ## Numerical Methods
 
-* A good resource for numerical methods.  Chapters 2, 3 and 4 talk about solving elliptic problems and discuss iterative methods.  [Finite Difference Methods for Ordinary and Partial Differential Equations: Steady-State and Time-Dependent Problems](http://epubs.siam.org.libproxy.boisestate.edu/doi/book/10.1137/1.9780898717839)
+* A good resource for numerical methods.  Chapters 2, 3 and 4 talk about solving elliptic problems and discuss iterative methods.  [*Finite Difference Methods for Ordinary and Partial Differential Equations: Steady-State and Time-Dependent Problems*](http://epubs.siam.org.libproxy.boisestate.edu/doi/book/10.1137/1.9780898717839).  Randall J. LeVeque (SIAM, 2007). 
 
-## Other interesting posts  (jobs and so on). 
+## Other interesting links
 
 * Jobs for NumPy Developers [Berkeley Institute for Data Science](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
