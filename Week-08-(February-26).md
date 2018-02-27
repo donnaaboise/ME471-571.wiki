@@ -26,7 +26,7 @@ More additions to `demo_util` library
 * Added `linspace_array` - works just like Matlab command.
 * Added `constant_array` - creates an array and sets entries to user supplied constant value.
 
-Homework #3 posted
+## Homework \#3 posted
 
 * For this assignment, you will write 5 codes.   In the first two, you will implement the Jacobi method for both cell-centered and node-centered meshes.  In the second two, you will implement the the Gauss-Seidel method on both type of meshes.  In the last code, you will implement the Conjugate Gradient method, on a mesh of your choice.
 
