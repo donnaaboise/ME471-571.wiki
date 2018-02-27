@@ -12,7 +12,7 @@ Added more command line switches
 
     $ mpirun -n 4 prob1_cc --kmax 100000 --tol 1e-10 -m 10 --loglevel essential
 
-Loglevel options : `silent`, `essential', 'production', 'info', 'debug'.
+Loglevel options : `silent`, `essential`, `production`, `info`, `debug`.
 
 More additions to `demo_util` library
 
@@ -21,9 +21,15 @@ More additions to `demo_util` library
     * `print_production`  - print results for analysis (only node 0)
     * `print_info`  - print more results for analysis/debugging (only node 0)
     * `print_debug` - print debug information (all processors)
-    * 'print_global' - kept for backward compatibility;  same as `print_essential`
+    * `print_global` - kept for backward compatibility;  same as `print_essential`
 
-* Added `linspace`
+* Added `linspace` - works just like Matlab command.
+* Added `constant_array` - creates an array and sets values to a constant
 
+Homework #3 posted
+
+* For this assignment, you will write 5 codes.   In the first two, you will implement the Jacobi method for both cell-centered and node-centered meshes.  In the second two, you will implement the the Gauss-Seidel method on both type of meshes.  In the last code, you will implement the Conjugate Gradient method, on a mesh of your choice.
 
 # Thursday
+
+Work in class on codes! 
