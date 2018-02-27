@@ -23,7 +23,7 @@ More additions to `demo_util` library
     * `print_debug` - print debug information (all processors)
     * `print_global` - kept for backward compatibility;  same as `print_essential`
 
-* Added `linspace` - works just like Matlab command.
+* Added `linspace_array` - works just like Matlab command.
 * Added `constant_array` - creates an array and sets values to a constant
 
 Homework #3 posted
