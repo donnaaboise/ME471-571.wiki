@@ -37,4 +37,6 @@ A **notebook** showing you the basic algorithm for Jacobi, GS and CG is provided
 
 # Thursday
 
-Work in class on codes! 
+* Red-black ordering to parallelize Gauss-Seidel
+* A different approach to iterative methods : Steepest descent
+* Questions on homework
