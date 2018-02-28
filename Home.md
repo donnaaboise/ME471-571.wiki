@@ -34,5 +34,5 @@ Some useful and interesting  links
 
 ## Other interesting links
 
-* High Performance Congjugate Gradient (HPCG) Benchmark  - [HPCG](http://www.hpcg-benchmark.org).  
+* High Performance Conjugate Gradient (HPCG) Benchmark  - [HPCG](http://www.hpcg-benchmark.org).  
 * Jobs for NumPy Developers [Berkeley Institute for Data Science](https://bids.berkeley.edu/news/bids-receives-sloan-foundation-grant-contribute-numpy-development)
