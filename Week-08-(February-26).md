@@ -40,7 +40,7 @@ A **notebook** showing you the basic algorithm for Jacobi, GS and CG is provided
 How to work with the Git repository
 * To get the latest code from our git repo, you can use the command 
 
-     $ git pull
+    $ git pull
 
 This will automatically download and merge the latest repo code (from `origin`) to  your repo.   Alternatively, you coudl use the two commands
 
