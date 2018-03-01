@@ -37,6 +37,33 @@ A **notebook** showing you the basic algorithm for Jacobi, GS and CG is provided
 
 # Thursday
 
+How to work with the Git repository
+* To get the latest code from our git repo, you can use the command 
+
+     $ git pull
+
+This will automatically download and merge the latest repo code (from `origin`) to  your repo.   Alternatively, you coudl use the two commands
+
+    $ git fetch
+    $ git merge origin/master
+
+If these commands don't work as expected, it is most likely because you have modified your copy of one or more files in the repo.  If this is the case, you can either check out a fresh copy of the file you modified (you will lose any changes your made)
+
+    $ git status
+
+to see what files have changed.  Then 
+
+    $ git checkout hmwk3_demo.c   # example!
+
+to get a fresh copy of a file that has changed.  
+
+A better strategy is to view the class repo as a "read-only" repo.   Make local copies of any files you wish to modify (preferably in a separate directory) and then you should never have any trouble pulling from the repo.
+
+
+
+for example
+
+
 * Red-black ordering to parallelize Gauss-Seidel
 * A different approach to iterative methods : Steepest descent
 * Questions on homework
