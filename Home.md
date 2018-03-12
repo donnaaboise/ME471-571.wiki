@@ -28,6 +28,8 @@ Some useful and interesting  links
 
 * [MPI Forum](http://mpi-forum.org).  This link provides latest information on the MPI Standard.  
 
+* [MPI Documentation](http://mpi-forum.org/docs/mpi-3.1/mpi31-report.pdf)
+
 ## Numerical Methods
 
 * A good resource for numerical methods.  Chapters 2, 3 and 4 talk about solving elliptic problems and discuss iterative methods.  [*Finite Difference Methods for Ordinary and Partial Differential Equations: Steady-State and Time-Dependent Problems*](http://epubs.siam.org.libproxy.boisestate.edu/doi/book/10.1137/1.9780898717839).  Randall J. LeVeque (SIAM, 2007). 
