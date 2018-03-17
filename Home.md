@@ -30,6 +30,8 @@ Some useful and interesting  links
 
 * [MPI Documentation](http://mpi-forum.org/docs/mpi-3.1/mpi31-report.pdf)
 
+* [Using MPI and Using Advanced MPI](http://www.mcs.anl.gov/research/projects/mpi/usingmpi/)  (written by William Gropp, ond of the original authors of MPICH). 
+
 ## Numerical Methods
 
 * A good resource for numerical methods.  Chapters 2, 3 and 4 talk about solving elliptic problems and discuss iterative methods.  [*Finite Difference Methods for Ordinary and Partial Differential Equations: Steady-State and Time-Dependent Problems*](http://epubs.siam.org.libproxy.boisestate.edu/doi/book/10.1137/1.9780898717839).  Randall J. LeVeque (SIAM, 2007). 
