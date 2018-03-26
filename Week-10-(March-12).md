@@ -2,7 +2,7 @@
 
 * Slides from SIAM PP meeting (communication avoid algorithms)
 
-* Homework questions
+* Homework questions on Hmwk #3
 
 # Thursday
 
