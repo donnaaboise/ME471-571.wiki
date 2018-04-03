@@ -20,6 +20,8 @@ Some useful and interesting  links
 
 * [C Tutorial](http://www.lysator.liu.se/c/bwk-tutor.html).  Brian Kernighan's (of Kernighan and Ritchie fame) Online C tutorial. 
 
+* Documentation for [**OpenMPI**](https://www.open-mpi.org/doc/v3.0/).   This is a well-laid out website which makes it easy to find all MPI commands, and descriptions of functions often goes beyond what is available on on MPICH sites.
+
 ## MPI 
 
 * [MPI Tutorial](https://www.math.tu-cottbus.de/%7Ekd/parallel/mpi/mpi-course.book_1.html).  A Tutorial provided by the University of Cottbus (Germany). 
