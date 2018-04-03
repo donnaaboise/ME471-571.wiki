@@ -20,8 +20,6 @@ Some useful and interesting  links
 
 * [C Tutorial](http://www.lysator.liu.se/c/bwk-tutor.html).  Brian Kernighan's (of Kernighan and Ritchie fame) Online C tutorial. 
 
-* Documentation for [**OpenMPI**](https://www.open-mpi.org/doc/v3.0/).   This is a well-laid out website which makes it easy to find all MPI commands, and descriptions of functions often goes beyond what is available on on MPICH sites.
-
 ## MPI 
 
 * [MPI Tutorial](https://www.math.tu-cottbus.de/%7Ekd/parallel/mpi/mpi-course.book_1.html).  A Tutorial provided by the University of Cottbus (Germany). 
@@ -34,6 +32,7 @@ Some useful and interesting  links
 
 * [Using MPI and Using Advanced MPI](http://www.mcs.anl.gov/research/projects/mpi/usingmpi/)  (written by William Gropp, ond of the original authors of MPICH). 
 
+* Documentation for [**OpenMPI**](https://www.open-mpi.org/doc/v3.0/).   This is a well-laid out website which makes it easy to find all MPI commands, and descriptions of functions often goes beyond what is available on on MPICH sites.
 ## Numerical Methods
 
 * A good resource for numerical methods.  Chapters 2, 3 and 4 talk about solving elliptic problems and discuss iterative methods.  [*Finite Difference Methods for Ordinary and Partial Differential Equations: Steady-State and Time-Dependent Problems*](http://epubs.siam.org.libproxy.boisestate.edu/doi/book/10.1137/1.9780898717839).  Randall J. LeVeque (SIAM, 2007). 
