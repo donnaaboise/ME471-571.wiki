@@ -12,7 +12,7 @@ Some useful and interesting  links
 
 ## Python
 
-* [Python Documentaton](https://docs.python.org/3/)
+* [Python Documentation](https://docs.python.org/3/)
 
 ## C programming language
 
