@@ -37,6 +37,10 @@ Some useful and interesting  links
 
 * A good resource for numerical methods.  Chapters 2, 3 and 4 talk about solving elliptic problems and discuss iterative methods.  [*Finite Difference Methods for Ordinary and Partial Differential Equations: Steady-State and Time-Dependent Problems*](http://epubs.siam.org.libproxy.boisestate.edu/doi/book/10.1137/1.9780898717839).  Randall J. LeVeque (SIAM, 2007). 
 
+## GPU Programming
+
+* Download example programs from [Cuda by Example](https://developer.nvidia.com/cuda-example).
+
 ## Other interesting links
 
 * High Performance Conjugate Gradient (HPCG) Benchmark  - [HPCG](http://www.hpcg-benchmark.org).  
