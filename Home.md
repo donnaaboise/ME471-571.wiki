@@ -39,7 +39,7 @@ Some useful and interesting  links
 
 ## GPU Programming
 
-* Download example programs from [Cuda by Example](https://developer.nvidia.com/cuda-example).
+* Download example programs from [CUDA by Example](https://developer.nvidia.com/cuda-example).
 
 ## Other interesting links
 
