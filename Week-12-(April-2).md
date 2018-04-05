@@ -12,7 +12,7 @@ We will be working on the Redhawk cluster to access GPUs.
 
     ssh <yourname>@redhawk.boisestate.edu
 
-Set up an [ssh key](https://github.com/donnaaboise/ME471-571/wiki/Week-03---(January-22)) to avoid being asked to enter your password each time.  
+* Set up an [ssh key](https://github.com/donnaaboise/ME471-571/wiki/Week-03---(January-22)) to avoid being asked to enter your password each time.  
 
 * Create a `.bashrc` file.  Here is a [minimal example](https://github.com/donnaaboise/ME471-571/tree/master/misc) that you should find useful.   In this file, there are commands to
 
