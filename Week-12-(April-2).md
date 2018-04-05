@@ -8,4 +8,10 @@ I have applied for Kestrel accounts for the class.
 
 # Thursday
 
+* Logging into Redhawk
+
+    ssh <yourname>@redhawk.boisestate.edu
+
+Set up an [ssh key]() to avoid being asked to enter your password each time.  
+
 * Introduction to programming in CUDA
