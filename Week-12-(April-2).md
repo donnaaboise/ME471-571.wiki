@@ -16,8 +16,8 @@ We will be working on the Redhawk cluster to access GPUs.
 
 * Create a `.bashrc` file.  Here is a [minimal example](https://github.com/donnaaboise/ME471-571/tree/master/misc) that you should find useful.   
 
-`   # .bashrc file
-    # Source global definitions
+`
+    # .bashrc file   
     if [ -f /etc/bashrc ]; then
     	. /etc/bashrc
     fi
