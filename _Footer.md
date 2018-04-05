@@ -1,1 +1,1 @@
-Introduction to Parallel Computing (ME471/571, BSU)
+@DonnaCalhoun Introduction to Parallel Computing (ME471/571, BSU)
