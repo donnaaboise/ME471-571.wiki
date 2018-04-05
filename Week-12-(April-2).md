@@ -31,7 +31,7 @@ Here is a [minimal example](https://github.com/donnaaboise/ME471-571/tree/master
     module load python/3.5.1
     # source ~/.bash_alias
     export PATH=.:${PATH}
-`
+
 
 In this file, there are commands to
 
