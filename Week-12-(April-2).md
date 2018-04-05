@@ -14,12 +14,15 @@ We will be working on the Redhawk cluster to access GPUs.
 
 * Set up an [ssh key](https://github.com/donnaaboise/ME471-571/wiki/Week-03---(January-22)) to avoid being asked to enter your password each time.  
 
-* Create a `.bashrc` file.  Here is a [minimal example](https://github.com/donnaaboise/ME471-571/tree/master/misc) that you should find useful.   
+* Create a `.bashrc` file.  
+
+Here is a [minimal example](https://github.com/donnaaboise/ME471-571/tree/master/misc) that you should find useful.   
 
     # .bashrc file   
     if [ -f /etc/bashrc ]; then
     	. /etc/bashrc
     fi
+
     # User specific aliases and functions
     module load gcc/4.8.1
     module load slurm 
@@ -29,18 +32,20 @@ We will be working on the Redhawk cluster to access GPUs.
     # source ~/.bash_alias
     export PATH=.:${PATH}
 `
-And here is a simple `.bash_alias` file:
-
-    # .bash_alias
-    alias ls="ls -F --color"
-    alias rm="rm -i"
-    alias cp="cp -i"
 
 In this file, there are commands to
 
     * Load the CUDA toolkit which is needed to compile CUDA programs.  (Note: version 8.0 is not compatible with the installed driver;  so we only load version 7.5). 
     * Load OpenMPI (an MPI implementation; alternative to MPICH)
     * Load the version of gcc needed to compile CUDA ( version ~ 4.8).  
+
+Here is a simple `.bash_alias` file:
+
+    # .bash_alias
+    alias ls="ls -F --color"
+    alias rm="rm -i"
+    alias cp="cp -i"
+
 
 ## Introduction to programming in CUDA
 
