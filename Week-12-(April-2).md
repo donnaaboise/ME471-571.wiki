@@ -22,7 +22,7 @@ We will be working on the Redhawk cluster to access GPUs.
 
 ## Introduction to programming in CUDA
 
-At one level, a CUDA program looks very much like a C program, but with some strange "kernel" commands.  Here is a very simple Hello, World program that calls the CUDA kernel
+A CUDA program looks very much like a C program, but with some strange "kernel" commands.  Here is a very simple Hello, World program that calls the CUDA kernel
 
     #include <stdio.h>
 
