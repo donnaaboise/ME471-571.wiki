@@ -16,6 +16,7 @@ We will be working on the Redhawk cluster to access GPUs.
 
 * Create a `.bashrc` file.  Here is a [minimal example](https://github.com/donnaaboise/ME471-571/tree/master/misc) that you should find useful.   
 
+`
     # .bashrc file
     # Source global definitions
     if [ -f /etc/bashrc ]; then
@@ -31,7 +32,7 @@ We will be working on the Redhawk cluster to access GPUs.
 
     # source ~/.bash_alias
     export PATH=.:${PATH}
-
+`
 And here is a simple `.bash_alias` file:
 
     # .bash_alias
