@@ -42,4 +42,4 @@ To compile this, we use the NVIDIA compiler `nvcc`:
 
     $ nvcc -o simple_kernel simple_kernel.cu
 
-There are many simple examples like this on the Nvidia {Cuda by Example)[https://developer.nvidia.com/cuda-example] webpage.   These examples are explained in more detail in the book Cuda By Example (Sanders and Kandrot). 
+There are many simple examples like this on the Nvidia [Cuda by Example](https://developer.nvidia.com/cuda-example) webpage.   These examples are explained in more detail in the book Cuda By Example (Sanders and Kandrot). 
