@@ -4,7 +4,7 @@
 
 ## Accessing GPUs for programming in CUDA.   
 
-I have applied for Kestrel accounts for the class.   
+We will be working on the Redhawk cluster to access GPUs.   
 
 # Thursday
 
