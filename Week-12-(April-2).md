@@ -40,4 +40,4 @@ At one level, a CUDA program looks very much like a C program, but with some str
 We create this file and save it with an extension `.cu` to indicate that it should be compiled as a CUDA file. 
 To compile this, we use the NVIDIA compiler `nvcc`:
 
-    $ mvcc -o simple_kernel simple_kernel.cu
+    $ nvcc -o simple_kernel simple_kernel.cu
