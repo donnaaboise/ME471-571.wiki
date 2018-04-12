@@ -23,7 +23,7 @@ Then
 
 Copy this contents this file to the clipboard.   Then, visit [this site](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) to add an ssh key to your GitHub site.  *NOTE* If you do not already have a GitHub account, you will need to create one.
 
-If you have two ssh keys, you may need to create  an ssh configuration file to indicate which key goes with GitHub. 
+If you have two ssh keys (i.e. one to log into Redhawk, and now one to use with GitHub), you may need to create an ssh configuration file to indicate which key goes with GitHub. 
 In the `/.ssh` directory, create file `config` with the following lines. 
 
     # file: ~/.ssh/config
@@ -31,6 +31,6 @@ In the `/.ssh` directory, create file `config` with the following lines.
     Host github
        HostName github.com
        User git
-       IdentityFile ~/.ssh/id_rsa_redhawk        # Use the name of the 
+       IdentityFile ~/.ssh/id_rsa_redhawk  
 
 You should then be set up to use git to fetch from the class repository. 
