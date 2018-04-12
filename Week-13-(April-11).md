@@ -26,6 +26,7 @@ Copy this contents this file to the clipboard.   Then, visit [this site](https:/
 If you have two ssh keys, you may need to create  an ssh configuration file to indicate which key goes with GitHub. 
 In the `/.ssh` directory, create file `config` with the following lines. 
 
+    # file: ~/.ssh/config
     # github Redhawk
     Host github
        HostName github.com
