@@ -41,6 +41,8 @@ Some useful and interesting  links
 
 * Download example programs from [CUDA by Example](https://developer.nvidia.com/cuda-example).
 
+* Nvidia [Profiler User's Guide](https://docs.nvidia.com/cuda/profiler-users-guide/index.html)
+
 ## Other interesting links
 
 * High Performance Conjugate Gradient (HPCG) Benchmark  - [HPCG](http://www.hpcg-benchmark.org).  
